@@ -21,6 +21,8 @@ class FakePlantSimulation:
         if not match:
             raise KeyError(expression)
         parent, key = match.groups()
+        if parent.endswith(".NewMU"):
+            parent = self.objects[parent[:-len(".NewMU")]]["NewMU"]
         if key == "NumPred":
             return sum(dst == parent for src, dst in self.connections)
         if key == "NumSucc":
@@ -33,6 +35,10 @@ class FakePlantSimulation:
 
     def ExecuteSimTalk(self, code: str):
         self.commands.append(code)
+        if code == '.MUs.Container.derive(.MUs, "Csomag")':
+            assert ".MUs.Csomag" not in self.objects
+            self.objects[".MUs.Csomag"] = {"Name": "Csomag"}
+            return
         if ".Models.createFolder" in code:
             self.objects[".Models.BeadandoModulok"] = {"Name": "BeadandoModulok"}
             return
@@ -122,7 +128,9 @@ def test_full_model_builds_on_fake_com(tmp_path: Path):
         "ExitStrategyPercentageValues"
     ] == "[66,34]"
     assembly = fake.objects[".Models.BeadandoModulok.PACK_Template.Csomagolas_10perc"]
-    assert assembly["AssemblyMode"] == "Delete MUs"
+    assert assembly["AssemblyMode"] == "Attach MUs"
+    assert assembly["ExitingMU"] == "New MU"
+    assert assembly["NewMU"] == ".MUs.Csomag"
     assert assembly["PartListMode"] == "None"
     assert builder.assembly_table_attribute == "PartListMode"
     assert builder.event_end_attribute == "End"
@@ -141,6 +149,30 @@ def test_full_model_builds_on_fake_com(tmp_path: Path):
         assert fake.objects[source]["Interval"] == 1
 
 
+def add_package_sample(fake, mu_class="Csomag", content=1):
+    admin = ".Models.Model.Csomagolas.Csomagolas_Admin_1perc"
+    fake.objects[admin]["NumMU"] = 1
+    fake.objects[admin + ".cont"] = {"Name": mu_class, "NumMU": content}
+    fake.objects[admin + ".cont.cont"] = {"Name": "Part"}
+
+
+def test_unpacked_pc_after_packing_fails(tmp_path: Path):
+    import pytest
+    fake = FakePlantSimulation()
+    builder = LiveBuilder(fake, tmp_path)
+    builder.build()
+    fake.objects[".Models.Model.Kiszallitott_JO"]["StatDeleted"] = 7000
+    fake.objects[".Models.Model.Minosegellenorzes.Rossz_Termekek"]["StatDeleted"] = 3000
+    fake.objects[builder.event]["SimTime"] = 4210000
+    fake.objects[".Models.Model.PC_Beerkezes_10000"]["StatNumOut"] = 10000
+    fake.objects[".Models.Model.Csomagolas.Csomagolas_10perc"]["StatNumOut"] = 7000
+    fake.objects[".Models.Model.Szallitas_Elokeszites.Rakodo1_5perc"]["StatNumOut"] = 4620
+    fake.objects[".Models.Model.Szallitas_Elokeszites.Rakodo2_10perc"]["StatNumOut"] = 2380
+    add_package_sample(fake, mu_class="Part", content=0)
+    with pytest.raises(RuntimeError, match="Szimul"):
+        builder.run(timeout_s=2)
+
+
 def test_lot_uses_cumulative_drain_deleted_statistic(tmp_path: Path):
     fake = FakePlantSimulation()
     builder = LiveBuilder(fake, tmp_path)
@@ -156,7 +188,10 @@ def test_lot_uses_cumulative_drain_deleted_statistic(tmp_path: Path):
     fake.objects[".Models.Model.Csomagolas.Csomagolas_10perc"]["StatNumOut"] = 7010
     fake.objects[".Models.Model.Szallitas_Elokeszites.Rakodo1_5perc"]["StatNumOut"] = 4627
     fake.objects[".Models.Model.Szallitas_Elokeszites.Rakodo2_10perc"]["StatNumOut"] = 2383
+    add_package_sample(fake)
     result = builder.run(timeout_s=2)
+    assert result["packed_pc_inside_package"] is True
+    assert result["package_sample"]["mu_class"] == "Csomag"
     assert result["processed"] == 10000
     assert result["good"] == 7010 and result["bad"] == 2990
     assert result["complete"] is True
@@ -199,7 +234,7 @@ def test_wrong_assembly_mode_is_rejected(tmp_path: Path):
     builder = LiveBuilder(fake, tmp_path)
     builder.build()
     assembly = ".Models.BeadandoModulok.PACK_Template.Csomagolas_10perc"
-    fake.objects[assembly]["AssemblyMode"] = "Attach MUs"
+    fake.objects[assembly]["AssemblyMode"] = "Delete MUs"
     with pytest.raises(RuntimeError, match="AssemblyMode"):
         builder.verify()
 

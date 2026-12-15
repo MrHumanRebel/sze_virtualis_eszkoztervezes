@@ -82,6 +82,20 @@ Ez a mód mindkét elődről egy-egy elemet vár; a `MainMU=1` a PC,
 a második bemenet a csomagolóanyag. Hibás visszaolvasásnál a program
 nem menti jóvá a modellt.
 
+## Csomagolás javítása (oktatói visszajelzés: „A csomagolás nem jó”)
+
+A korábbi változat `AssemblyMode = Delete MUs` / `ExitingMU = Main MU`
+beállítással a csomagolóanyagot egyszerűen törölte, a PC pedig
+csomagolatlanul ment tovább. Javítva: `AssemblyMode = Attach MUs`,
+`ExitingMU = New MU`, `NewMU = .MUs.Csomag` (a `Container` osztályból
+származtatva). A csomagolóanyagból új `Csomag` konténer lesz, a PC
+ebbe kerül, és így halad a szállítás-előkészítésbe.
+
+A Plant Simulation 2404 nem tud MU-t `Part` típusú fő MU-ra tölteni
+(`Attach MUs` + `Main MU` esetén a szimuláció elakad), ezért kell az új
+konténer. A futás t=1000 s-nál mintát vesz: a `simulation_result.json`
+`package_sample` mezője mutatja, hogy a kimenő egység `Csomag`, benne 1 PC.
+
 A 2404-es logban szintén látható `SingleProc`, `Line` és `Assembly`
 elnevezések a 2404-ben nem létező próbálkozások voltak, és a generátor
 átváltott `Station`, `Conveyor`, `AssemblyStation` típusokra. Ezek

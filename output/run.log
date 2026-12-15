@@ -216,3 +216,227 @@
 2026-11-22 20:18:22,288 | INFO | Valódi Siemens képek: 5
 2026-11-22 20:18:22,860 | INFO | Eredményjegyzőkönyv: D:\Downloads\sze_virtualis_eszkoztervezes-main\output\Siemens_meresi_jegyzokonyv.pdf
 2026-11-22 20:18:22,860 | INFO | Fájl: D:\Downloads\sze_virtualis_eszkoztervezes-main\output\JAXC3C.spp
+2026-12-15 08:52:43,456 | INFO | Plant Simulation COM kapcsolódás: Tecnomatix.PlantSimulation.RemoteControl.24.4
+2026-12-15 08:52:43,627 | INFO | Új Siemens modell létrehozva
+2026-12-15 08:52:43,636 | INFO | Fő 2D Frame: .Models.Model
+2026-12-15 08:52:43,653 | INFO | OK három Frame osztály mappája
+2026-12-15 08:52:43,655 | INFO | OK Csomag (Container) MU osztály
+2026-12-15 08:52:43,663 | INFO | Objektum: .Models.BeadandoModulok.QA_Template [.MaterialFlow.Frame]
+2026-12-15 08:52:43,664 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.In [.MaterialFlow.Interface]
+2026-12-15 08:52:43,664 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Out [.MaterialFlow.Interface]
+2026-12-15 08:52:43,665 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Ellenorzes_3perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,665 | INFO | OK .Models.BeadandoModulok.QA_Template.Ellenorzes_3perc.ProcTime
+2026-12-15 08:52:43,666 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Jo70_Rossz30 [.MaterialFlow.Station]
+2026-12-15 08:52:43,666 | INFO | OK .Models.BeadandoModulok.QA_Template.Jo70_Rossz30.ProcTime
+2026-12-15 08:52:43,666 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Cimke_JO_20mp [.MaterialFlow.Station]
+2026-12-15 08:52:43,667 | INFO | OK .Models.BeadandoModulok.QA_Template.Cimke_JO_20mp.ProcTime
+2026-12-15 08:52:43,667 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Cimke_ROSSZ_20mp [.MaterialFlow.Station]
+2026-12-15 08:52:43,668 | INFO | OK .Models.BeadandoModulok.QA_Template.Cimke_ROSSZ_20mp.ProcTime
+2026-12-15 08:52:43,668 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.Rossz_Termekek [.MaterialFlow.Drain]
+2026-12-15 08:52:43,668 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q01 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,669 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q01.Length
+2026-12-15 08:52:43,669 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q01.Speed
+2026-12-15 08:52:43,669 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q01
+2026-12-15 08:52:43,669 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q01
+2026-12-15 08:52:43,670 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q02 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,671 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q02.Length
+2026-12-15 08:52:43,671 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q02.Speed
+2026-12-15 08:52:43,671 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q02
+2026-12-15 08:52:43,671 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q02
+2026-12-15 08:52:43,673 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q03_JO [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,673 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q03_JO.Length
+2026-12-15 08:52:43,673 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q03_JO.Speed
+2026-12-15 08:52:43,673 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q03_JO
+2026-12-15 08:52:43,673 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q03_JO
+2026-12-15 08:52:43,674 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q04_ROSSZ [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,674 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q04_ROSSZ.Length
+2026-12-15 08:52:43,674 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q04_ROSSZ.Speed
+2026-12-15 08:52:43,675 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q04_ROSSZ
+2026-12-15 08:52:43,675 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q04_ROSSZ
+2026-12-15 08:52:43,676 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q05 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,676 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q05.Length
+2026-12-15 08:52:43,676 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q05.Speed
+2026-12-15 08:52:43,676 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q05
+2026-12-15 08:52:43,676 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q05
+2026-12-15 08:52:43,677 | INFO | Objektum: .Models.BeadandoModulok.QA_Template.CV_Q06 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,677 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q06.Length
+2026-12-15 08:52:43,677 | INFO | OK .Models.BeadandoModulok.QA_Template.CV_Q06.Speed
+2026-12-15 08:52:43,678 | INFO | OK szalag be: .Models.BeadandoModulok.QA_Template.CV_Q06
+2026-12-15 08:52:43,678 | INFO | OK szalag ki: .Models.BeadandoModulok.QA_Template.CV_Q06
+2026-12-15 08:52:43,678 | INFO | OK .Models.BeadandoModulok.QA_Template.Jo70_Rossz30.ExitStrategy
+2026-12-15 08:52:43,678 | INFO | OK elágazás Jo70_Rossz30
+2026-12-15 08:52:43,679 | INFO | OK .Models.BeadandoModulok.QA_Template.Jo70_Rossz30.ExitStrategyBlocking
+2026-12-15 08:52:43,680 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template [.MaterialFlow.Frame]
+2026-12-15 08:52:43,680 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.In [.MaterialFlow.Interface]
+2026-12-15 08:52:43,681 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.Out [.MaterialFlow.Interface]
+2026-12-15 08:52:43,681 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras [.MaterialFlow.Source]
+2026-12-15 08:52:43,682 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras.TimeOfGeneration
+2026-12-15 08:52:43,682 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras.Start
+2026-12-15 08:52:43,682 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras.Stop
+2026-12-15 08:52:43,682 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras.Interval
+2026-12-15 08:52:43,683 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras.Number
+2026-12-15 08:52:43,683 | INFO | Forras: .Models.BeadandoModulok.PACK_Template.Csomagoloanyag_Forras / 10000 darab / 1 mp
+2026-12-15 08:52:43,683 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.PC_Elokeszites_20mp [.MaterialFlow.Station]
+2026-12-15 08:52:43,683 | INFO | OK .Models.BeadandoModulok.PACK_Template.PC_Elokeszites_20mp.ProcTime
+2026-12-15 08:52:43,684 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.Anyag_Elokeszites_20mp [.MaterialFlow.Station]
+2026-12-15 08:52:43,684 | INFO | OK .Models.BeadandoModulok.PACK_Template.Anyag_Elokeszites_20mp.ProcTime
+2026-12-15 08:52:43,684 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc [.MaterialFlow.AssemblyStation]
+2026-12-15 08:52:43,685 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc.ProcTime
+2026-12-15 08:52:43,685 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.Csomagolas_Admin_1perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,686 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_Admin_1perc.ProcTime
+2026-12-15 08:52:43,686 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P01 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,687 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P01.Length
+2026-12-15 08:52:43,687 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P01.Speed
+2026-12-15 08:52:43,687 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P01
+2026-12-15 08:52:43,687 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P01
+2026-12-15 08:52:43,687 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P02_PC [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,689 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P02_PC.Length
+2026-12-15 08:52:43,689 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P02_PC.Speed
+2026-12-15 08:52:43,689 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P02_PC
+2026-12-15 08:52:43,689 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P02_PC
+2026-12-15 08:52:43,690 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P03 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,690 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P03.Length
+2026-12-15 08:52:43,690 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P03.Speed
+2026-12-15 08:52:43,690 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P03
+2026-12-15 08:52:43,691 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P03
+2026-12-15 08:52:43,691 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P04_ANYAG [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,691 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P04_ANYAG.Length
+2026-12-15 08:52:43,692 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P04_ANYAG.Speed
+2026-12-15 08:52:43,692 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P04_ANYAG
+2026-12-15 08:52:43,692 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P04_ANYAG
+2026-12-15 08:52:43,693 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P05 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,693 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P05.Length
+2026-12-15 08:52:43,693 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P05.Speed
+2026-12-15 08:52:43,693 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P05
+2026-12-15 08:52:43,693 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P05
+2026-12-15 08:52:43,694 | INFO | Objektum: .Models.BeadandoModulok.PACK_Template.CV_P06 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,694 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P06.Length
+2026-12-15 08:52:43,694 | INFO | OK .Models.BeadandoModulok.PACK_Template.CV_P06.Speed
+2026-12-15 08:52:43,695 | INFO | OK szalag be: .Models.BeadandoModulok.PACK_Template.CV_P06
+2026-12-15 08:52:43,695 | INFO | OK szalag ki: .Models.BeadandoModulok.PACK_Template.CV_P06
+2026-12-15 08:52:43,695 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc.PartListMode
+2026-12-15 08:52:43,695 | INFO | Assembly table mode: PartListMode.None (read-back OK)
+2026-12-15 08:52:43,696 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc.MainMU
+2026-12-15 08:52:43,696 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc.AssemblyMode
+2026-12-15 08:52:43,696 | INFO | OK .Models.BeadandoModulok.PACK_Template.Csomagolas_10perc.ExitingMU
+2026-12-15 08:52:43,696 | INFO | OK csomag MU osztály
+2026-12-15 08:52:43,698 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template [.MaterialFlow.Frame]
+2026-12-15 08:52:43,698 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.In [.MaterialFlow.Interface]
+2026-12-15 08:52:43,699 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Out [.MaterialFlow.Interface]
+2026-12-15 08:52:43,699 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Szallitas_Admin_1perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,700 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Szallitas_Admin_1perc.ProcTime
+2026-12-15 08:52:43,700 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Rakodo_66_34 [.MaterialFlow.Station]
+2026-12-15 08:52:43,700 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Rakodo_66_34.ProcTime
+2026-12-15 08:52:43,701 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Rakodo1_5perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,701 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Rakodo1_5perc.ProcTime
+2026-12-15 08:52:43,701 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Rakodo2_10perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,701 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Rakodo2_10perc.ProcTime
+2026-12-15 08:52:43,702 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.Kiszallitas_1perc [.MaterialFlow.Station]
+2026-12-15 08:52:43,702 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Kiszallitas_1perc.ProcTime
+2026-12-15 08:52:43,702 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S01 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,703 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S01.Length
+2026-12-15 08:52:43,703 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S01.Speed
+2026-12-15 08:52:43,703 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S01
+2026-12-15 08:52:43,703 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S01
+2026-12-15 08:52:43,704 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S02 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,704 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S02.Length
+2026-12-15 08:52:43,704 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S02.Speed
+2026-12-15 08:52:43,705 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S02
+2026-12-15 08:52:43,705 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S02
+2026-12-15 08:52:43,706 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S03_66 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,706 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S03_66.Length
+2026-12-15 08:52:43,706 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S03_66.Speed
+2026-12-15 08:52:43,706 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S03_66
+2026-12-15 08:52:43,707 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S03_66
+2026-12-15 08:52:43,707 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S04_34 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,707 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S04_34.Length
+2026-12-15 08:52:43,708 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S04_34.Speed
+2026-12-15 08:52:43,708 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S04_34
+2026-12-15 08:52:43,708 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S04_34
+2026-12-15 08:52:43,709 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S05 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,709 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S05.Length
+2026-12-15 08:52:43,709 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S05.Speed
+2026-12-15 08:52:43,709 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S05
+2026-12-15 08:52:43,709 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S05
+2026-12-15 08:52:43,710 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S06 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,710 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S06.Length
+2026-12-15 08:52:43,710 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S06.Speed
+2026-12-15 08:52:43,711 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S06
+2026-12-15 08:52:43,711 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S06
+2026-12-15 08:52:43,711 | INFO | Objektum: .Models.BeadandoModulok.SHIP_Template.CV_S07 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,712 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S07.Length
+2026-12-15 08:52:43,712 | INFO | OK .Models.BeadandoModulok.SHIP_Template.CV_S07.Speed
+2026-12-15 08:52:43,712 | INFO | OK szalag be: .Models.BeadandoModulok.SHIP_Template.CV_S07
+2026-12-15 08:52:43,712 | INFO | OK szalag ki: .Models.BeadandoModulok.SHIP_Template.CV_S07
+2026-12-15 08:52:43,713 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Rakodo_66_34.ExitStrategy
+2026-12-15 08:52:43,713 | INFO | OK elágazás Rakodo_66_34
+2026-12-15 08:52:43,713 | INFO | OK .Models.BeadandoModulok.SHIP_Template.Rakodo_66_34.ExitStrategyBlocking
+2026-12-15 08:52:43,714 | INFO | Objektum: .Models.Model.PC_Beerkezes_10000 [.MaterialFlow.Source]
+2026-12-15 08:52:43,714 | INFO | OK .Models.Model.PC_Beerkezes_10000.TimeOfGeneration
+2026-12-15 08:52:43,715 | INFO | OK .Models.Model.PC_Beerkezes_10000.Start
+2026-12-15 08:52:43,715 | INFO | OK .Models.Model.PC_Beerkezes_10000.Stop
+2026-12-15 08:52:43,715 | INFO | OK .Models.Model.PC_Beerkezes_10000.Interval
+2026-12-15 08:52:43,715 | INFO | OK .Models.Model.PC_Beerkezes_10000.Number
+2026-12-15 08:52:43,715 | INFO | Forras: .Models.Model.PC_Beerkezes_10000 / 10000 darab / 1 mp
+2026-12-15 08:52:43,716 | INFO | Objektum: .Models.Model.Minosegellenorzes [.Models.BeadandoModulok.QA_Template]
+2026-12-15 08:52:43,718 | INFO | Objektum: .Models.Model.Csomagolas [.Models.BeadandoModulok.PACK_Template]
+2026-12-15 08:52:43,719 | INFO | Objektum: .Models.Model.Szallitas_Elokeszites [.Models.BeadandoModulok.SHIP_Template]
+2026-12-15 08:52:43,720 | INFO | Objektum: .Models.Model.Kiszallitott_JO [.MaterialFlow.Drain]
+2026-12-15 08:52:43,721 | INFO | Objektum: .Models.Model.CV_MAIN01 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,721 | INFO | OK .Models.Model.CV_MAIN01.Length
+2026-12-15 08:52:43,721 | INFO | OK .Models.Model.CV_MAIN01.Speed
+2026-12-15 08:52:43,723 | INFO | Objektum: .Models.Model.CV_MAIN02 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,723 | INFO | OK .Models.Model.CV_MAIN02.Length
+2026-12-15 08:52:43,723 | INFO | OK .Models.Model.CV_MAIN02.Speed
+2026-12-15 08:52:43,724 | INFO | Objektum: .Models.Model.CV_MAIN03 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,725 | INFO | OK .Models.Model.CV_MAIN03.Length
+2026-12-15 08:52:43,725 | INFO | OK .Models.Model.CV_MAIN03.Speed
+2026-12-15 08:52:43,726 | INFO | Objektum: .Models.Model.CV_MAIN04 [.MaterialFlow.Conveyor]
+2026-12-15 08:52:43,727 | INFO | OK .Models.Model.CV_MAIN04.Length
+2026-12-15 08:52:43,727 | INFO | OK .Models.Model.CV_MAIN04.Speed
+2026-12-15 08:52:43,728 | INFO | OK .Models.Model.EventController.End
+2026-12-15 08:52:43,728 | INFO | EventController.End = 12000000 s (read-back OK)
+2026-12-15 08:52:43,728 | INFO | OK .Models.Model.EventController.StartStat
+2026-12-15 08:52:43,729 | INFO | Objektum: .Models.Model.Allomas_Statisztika [str_to_obj(".UserInterface.Chart")]
+2026-12-15 08:52:43,729 | INFO | OK Chart: Ellenorzes_3perc
+2026-12-15 08:52:43,729 | INFO | OK Chart: Cimke_JO_20mp
+2026-12-15 08:52:43,730 | INFO | OK Chart: Cimke_ROSSZ_20mp
+2026-12-15 08:52:43,730 | INFO | OK Chart: PC_Elokeszites_20mp
+2026-12-15 08:52:43,730 | INFO | OK Chart: Anyag_Elokeszites_20mp
+2026-12-15 08:52:43,730 | INFO | OK Chart: Csomagolas_10perc
+2026-12-15 08:52:43,730 | INFO | OK Chart: Csomagolas_Admin_1perc
+2026-12-15 08:52:43,731 | INFO | OK Chart: Szallitas_Admin_1perc
+2026-12-15 08:52:43,731 | INFO | OK Chart: Rakodo1_5perc
+2026-12-15 08:52:43,731 | INFO | OK Chart: Rakodo2_10perc
+2026-12-15 08:52:43,732 | INFO | OK Chart: Kiszallitas_1perc
+2026-12-15 08:52:43,732 | INFO | OK .Models.Model.Allomas_Statisztika.DisplayInFrame
+2026-12-15 08:52:43,750 | INFO | Modell kész: 3 modul, 23×2 m szalag, 11 állomás, 2 elágazás
+2026-12-15 08:52:43,873 | INFO | SPP mentve: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\JAXC3C.spp (327680 byte)
+2026-12-15 08:52:43,873 | INFO | OK szimuláció reset
+2026-12-15 08:52:43,874 | INFO | OK .Models.Model.EventController.End
+2026-12-15 08:52:43,964 | INFO | OK csomag-mintavétel
+2026-12-15 08:52:44,166 | INFO | Csomag-minta t=1000 s: {'station': 'Szallitas_Elokeszites.Rakodo1_5perc', 'mu_class': 'Csomag', 'content_count': 1, 'content_class': 'Part'}
+2026-12-15 08:52:44,166 | INFO | OK .Models.Model.EventController.End
+2026-12-15 08:52:44,166 | INFO | OK szimuláció maximum sebességgel, animáció nélkül
+2026-12-15 08:52:44,382 | INFO | Szimuláció t=228367.2 s; forrás=1675; QC=1665; címkézett jó=1436; csomagolt=2160; kimenet=0 jó + 1 selejt / 10000
+2026-12-15 08:52:44,909 | INFO | OK szimuláció megállítása
+2026-12-15 08:52:44,911 | INFO | Teljes tétel átfutási ideje: 4200780.0 másodperc
+2026-12-15 08:52:45,019 | INFO | SPP mentve: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\JAXC3C.spp (335872 byte)
+2026-12-15 08:52:45,067 | INFO | OK Siemens PNG: 01_fomodell.png
+2026-12-15 08:52:45,067 | INFO | Siemens PNG elkészült: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\01_fomodell.png (21713 byte)
+2026-12-15 08:52:45,068 | INFO | Valódi Siemens-kép: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\01_fomodell.png
+2026-12-15 08:52:45,096 | INFO | OK Siemens PNG: 02_minosegellenorzes.png
+2026-12-15 08:52:45,097 | INFO | Siemens PNG elkészült: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\02_minosegellenorzes.png (16238 byte)
+2026-12-15 08:52:45,098 | INFO | Valódi Siemens-kép: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\02_minosegellenorzes.png
+2026-12-15 08:52:45,126 | INFO | OK Siemens PNG: 03_csomagolas.png
+2026-12-15 08:52:45,127 | INFO | Siemens PNG elkészült: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\03_csomagolas.png (16359 byte)
+2026-12-15 08:52:45,128 | INFO | Valódi Siemens-kép: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\03_csomagolas.png
+2026-12-15 08:52:45,157 | INFO | OK Siemens PNG: 04_szallitas_elokeszites.png
+2026-12-15 08:52:45,157 | INFO | Siemens PNG elkészült: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\04_szallitas_elokeszites.png (17241 byte)
+2026-12-15 08:52:45,158 | INFO | Valódi Siemens-kép: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\04_szallitas_elokeszites.png
+2026-12-15 08:52:45,209 | INFO | OK Siemens PNG: 05_allomasstatisztika.png
+2026-12-15 08:52:45,210 | INFO | Siemens PNG elkészült: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\05_allomasstatisztika.png (59490 byte)
+2026-12-15 08:52:45,210 | INFO | Valódi Siemens-kép: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\screenshots\05_allomasstatisztika.png
+2026-12-15 08:52:45,212 | INFO | Valódi Siemens képek: 5
+2026-12-15 08:52:45,976 | INFO | Eredményjegyzőkönyv: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\Siemens_meresi_jegyzokonyv.pdf
+2026-12-15 08:52:45,976 | INFO | Fájl: C:\Users\Daniel\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\fa7d116b-cdb8-40e8-90b0-016ef8517c34\6b170137-7035-422b-960d-650b20ba0ece\scratch-2026-12-15-e3a582\repo\output\JAXC3C.spp

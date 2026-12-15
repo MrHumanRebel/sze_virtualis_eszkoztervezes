@@ -14,7 +14,7 @@ A kiindulási alap a [változatlan eredeti feladatlap](assignment/PS_beadando_or
 | 4 | Hibás termékek: 30% | 70/30 elágazás; **3000 selejt** / 10 000 | Rendben |
 | 5 | Jó és rossz címkézés: 20–20 s | Két külön `Station` | Rendben |
 | 6 | Számítógép és csomagolóanyag előkészítése: 20–20 s | Két külön `Station` | Rendben |
-| 7 | 1 PC + 1 csomagolóanyag, 10 perc | `AssemblyStation`, `MainMU=1`, két bemenet, `ProcTime=600 s`; **7000 csomagolt PC** | Rendben |
+| 7 | 1 PC + 1 csomagolóanyag, 10 perc | `AssemblyStation`, két bemenet, `ProcTime=600 s`, `MainMU=1` (PC), `AssemblyMode=Attach MUs`, `ExitingMU=New MU`, `NewMU=.MUs.Csomag` (Container): a csomagolóanyagból csomag lesz, a PC **benne** halad tovább; **7000 csomag, mindegyikben 1 PC** (Siemens minta: `Csomag`, tartalom 1) | Rendben (javítva) |
 | 8 | Csomagolási és szállítási adminisztráció: 1–1 perc | Két külön 60 s-os állomás | Rendben |
 | 9 | Rakodó 1: 5 perc, rakodó 2: 10 perc, 66/34% | 300/600 s; **4620 / 2380 PC**, pontosan 66/34% | Rendben |
 | 10 | Kiszállítás: 1 perc | `Kiszallitas_1perc`, 60 s | Rendben |
