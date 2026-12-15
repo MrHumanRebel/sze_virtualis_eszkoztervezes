@@ -11,8 +11,15 @@
   "theoretical_minimum_pack_time_seconds": 4200000,
   "lot_time_at_least_pack_time": true,
   "defect_ratio": 0.3,
-  "lot_lead_time_seconds": 4200734.0,
-  "lot_lead_time_hours": 1166.8705555555555,
+  "lot_lead_time_seconds": 4200780.0,
+  "lot_lead_time_hours": 1166.8833333333334,
+  "package_sample": {
+    "station": "Szallitas_Elokeszites.Rakodo1_5perc",
+    "mu_class": "Csomag",
+    "content_count": 1,
+    "content_class": "Part"
+  },
+  "packed_pc_inside_package": true,
   "complete": true,
   "stop_reason": "complete",
   "pass_quantity_and_quality_tolerance": true,

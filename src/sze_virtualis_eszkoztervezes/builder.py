@@ -33,6 +33,9 @@ CLASSES = {
     "controller": (".Tools.EventController", ".MaterialFlow.EventController"),
 }
 
+# Container MU class created for the packed product (PC inside a package).
+PACKAGE_CLASS = ".MUs.Csomag"
+
 def simquote(value: str) -> str:
     # JSON-escaped string literals are suitable for the fixed ASCII object
     # names used in this model. Never interpolate untrusted SimTalk statements.
@@ -220,9 +223,27 @@ class LiveBuilder:
                 "a Plant Simulation verzióban: " + " | ".join(errors)
             )
         # Connection 1 supplies the PC, connection 2 the packaging material.
+        # Packing = the PC is put INTO a new package (Container "Csomag").
+        # The packaging material is consumed to form the package; the PC is
+        # attached to (loaded into) it and the package leaves the station.
+        # Plant Simulation 2404 cannot attach MUs onto a plain Part, so the
+        # exiting MU must be a newly created container.
         self.set_attr(obj, "MainMU", 1)
-        self.set_attr(obj, "AssemblyMode", "Delete MUs")
-        self.set_attr(obj, "ExitingMU", "Main MU")
+        self.set_attr(obj, "AssemblyMode", "Attach MUs")
+        self.set_attr(obj, "ExitingMU", "New MU")
+        self.execute(obj + ".NewMU := " + PACKAGE_CLASS, "csomag MU osztály")
+
+    def create_package_class(self) -> None:
+        """Create .MUs.Csomag: the container a packed PC travels in."""
+        try:
+            if str(self.get(PACKAGE_CLASS + ".Name")) == "Csomag":
+                return
+        except Exception:
+            pass
+        self.execute('.MUs.Container.derive(.MUs, "Csomag")',
+                     "Csomag (Container) MU osztály")
+        if str(self.get(PACKAGE_CLASS + ".Name")) != "Csomag":
+            raise RuntimeError("A .MUs.Csomag konténer osztály nem jött létre.")
 
     def configure_source(self, obj: str, node: Node):
         """Source quantity is Number, NOT the GUI-labelled Amount (2404)."""
@@ -281,8 +302,9 @@ class LiveBuilder:
                 self.set_attr(result, "ExitStrategyBlocking", True)
                 self.splits.append((result, node.percentages))
             if node.kind == "assembly":
-                # Two incoming connections, one from the PC and one from the box.
-                # Main MU is incoming connection #1. Box parts get consumed.
+                # Two incoming connections, one from the PC and one from the
+                # packaging material. Main MU is incoming connection #1 (PC);
+                # the PC leaves packed inside a new .MUs.Csomag container.
                 self.configure_assembly(result)
         return frame_path
 
@@ -290,6 +312,7 @@ class LiveBuilder:
         validate()
         self.create_model(template)
         self.create_folder()
+        self.create_package_class()
         for frame in FRAMES[:-1]:
             self.templates[frame.name] = self.create_frame(frame, self.folder)
         # The original main Frame already exists; populate it, do not create
@@ -424,8 +447,9 @@ class LiveBuilder:
             elif str(self.get(assembly_path + "." + self.assembly_table_attribute)).strip().casefold() != "none":
                 errors.append(assembly_path + ": assembly table mode is not None")
             for attr, expected in (("MainMU", 1),
-                                   ("AssemblyMode", "Delete MUs"),
-                                   ("ExitingMU", "Main MU")):
+                                   ("AssemblyMode", "Attach MUs"),
+                                   ("ExitingMU", "New MU"),
+                                   ("NewMU.Name", "Csomag")):
                 actual = self.get(assembly_path + "." + attr)
                 matches = (int(actual) == expected if isinstance(expected, int)
                            else str(actual).strip().casefold() == str(expected).casefold())
@@ -515,8 +539,56 @@ class LiveBuilder:
             "delivered": optional(self.root + ".Kiszallitott_JO.StatDeleted"),
         }
 
+    def sample_package(self):
+        """Read one real MU after packing: must be a Csomag holding one PC."""
+        for station in ("Csomagolas.Csomagolas_Admin_1perc",
+                        "Szallitas_Elokeszites.Szallitas_Admin_1perc",
+                        "Szallitas_Elokeszites.Rakodo1_5perc",
+                        "Szallitas_Elokeszites.Rakodo2_10perc",
+                        "Szallitas_Elokeszites.Kiszallitas_1perc"):
+            path = self.root + "." + station
+            try:
+                if int(self.get(path + ".NumMU")) < 1:
+                    continue
+                return {
+                    "station": station,
+                    "mu_class": str(self.get(path + ".cont.Name")),
+                    "content_count": int(self.get(path + ".cont.NumMU")),
+                    "content_class": str(self.get(path + ".cont.cont.Name")),
+                }
+            except Exception as exc:
+                LOG.debug("Package sample unavailable %s: %s", path, exc)
+        return None
+
+    def probe_first_package(self, until_s: int = 1000):
+        """Run to t=until_s, inspect the first packed MU, then restore End.
+
+        The full run finishes within seconds of wall time, so polling cannot
+        reliably catch a package in flight. The first PC is packed by about
+        t=850 s; at t=1000 s it is in the shipping stage. The run continues
+        from this point (no reset), so the batch result is unaffected.
+        """
+        attr = self.event_end_attribute or "End"
+        self.set_attr(self.event, attr, until_s)
+        try:
+            self.execute(self.event + ".start(false,false)", "csomag-mintavétel")
+            started = time.monotonic()
+            while time.monotonic() - started < 60:
+                time.sleep(0.2)
+                try:
+                    if not bool(self.get(self.event + ".isRunning")):
+                        break
+                except Exception:
+                    break
+            sample = self.sample_package()
+            LOG.info("Csomag-minta t=%s s: %s", until_s, sample)
+            return sample
+        finally:
+            self.set_attr(self.event, attr, ASSUMPTIONS["end_time_s"])
+
     def run(self, timeout_s: int = 900) -> dict:
         self.execute(self.event + ".reset", "szimuláció reset")
+        package_sample = self.probe_first_package()
         # Explicit Siemens API: start(WithAnimation=false, RealTime=false).
         # Without this, 4.2 million simulated seconds would take days in
         # real-time mode; the first QA decision alone takes 180 seconds.
@@ -608,6 +680,11 @@ class LiveBuilder:
             created_input = int(self.get(self.root + ".PC_Beerkezes_10000.StatNumOut"))
         except Exception:
             created_input = None
+        package_ok = bool(
+            package_sample
+            and package_sample["mu_class"] == "Csomag"
+            and package_sample["content_count"] == 1
+        )
         report = {
             "input_pc_count": 10000,
             "good": good,
@@ -626,6 +703,8 @@ class LiveBuilder:
             "lot_lead_time_hours": (
                 float(simtime) / 3600 if isinstance(simtime, (int, float)) else None
             ),
+            "package_sample": package_sample,
+            "packed_pc_inside_package": package_ok,
             "complete": completed,
             "stop_reason": stop_reason,
             "pass_quantity_and_quality_tolerance": (
@@ -636,6 +715,7 @@ class LiveBuilder:
                 and actual_loader_share is not None
                 and abs(actual_loader_share - 0.66) <= 0.03
                 and lot_time_valid
+                and package_ok
             ),
             "note": "Batch lead time is not per-unit mean throughput time."
         }
